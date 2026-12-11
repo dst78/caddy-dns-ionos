@@ -1,4 +1,4 @@
-- caddy:builder 2.11.4
-- caddy:alpine 2.11.4
-- caddy-dns-ionos 1.2.0
+- caddy:builder 2.11.9
+- caddy:alpine 2.11.9
+- caddy-dns-ionos 1.3.0
 

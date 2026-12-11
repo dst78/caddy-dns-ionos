@@ -1,8 +1,8 @@
-FROM caddy:2.11.4-builder-alpine AS builder
+FROM caddy:2.11.9-builder-alpine AS builder
 
-RUN xcaddy build  --with github.com/caddy-dns/ionos@v1.2.0
+RUN xcaddy build  --with github.com/caddy-dns/ionos@v1.3.0
 
-FROM caddy:2.11.4-alpine
+FROM caddy:2.11.9-alpine
 
 COPY --from=builder /usr/bin/caddy /usr/bin/caddy
 
